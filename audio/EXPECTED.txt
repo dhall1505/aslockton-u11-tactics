@@ -1,0 +1,115 @@
+Per-step files (preferred). n starts at 1 and matches content/narration.json.
+Optional full take: audio/<id>.mp3 (same words, in order, no extra intro).
+
+# gk — Goalkeeper
+audio/gk.mp3
+audio/gk-1.mp3
+audio/gk-2.mp3
+audio/gk-3.mp3
+audio/gk-4.mp3
+audio/gk-5.mp3
+# ld — Left defender
+audio/ld.mp3
+audio/ld-1.mp3
+audio/ld-2.mp3
+audio/ld-3.mp3
+audio/ld-4.mp3
+audio/ld-5.mp3
+# cd — Centre defender
+audio/cd.mp3
+audio/cd-1.mp3
+audio/cd-2.mp3
+audio/cd-3.mp3
+audio/cd-4.mp3
+audio/cd-5.mp3
+# rd — Right defender
+audio/rd.mp3
+audio/rd-1.mp3
+audio/rd-2.mp3
+audio/rd-3.mp3
+audio/rd-4.mp3
+audio/rd-5.mp3
+# sh — Shield
+audio/sh.mp3
+audio/sh-1.mp3
+audio/sh-2.mp3
+audio/sh-3.mp3
+audio/sh-4.mp3
+audio/sh-5.mp3
+# lk — Link
+audio/lk.mp3
+audio/lk-1.mp3
+audio/lk-2.mp3
+audio/lk-3.mp3
+audio/lk-4.mp3
+audio/lk-5.mp3
+# st — Striker
+audio/st.mp3
+audio/st-1.mp3
+audio/st-2.mp3
+audio/st-3.mp3
+audio/st-4.mp3
+audio/st-5.mp3
+# attack-corner — Attacking corner kick-in
+audio/attack-corner.mp3
+audio/attack-corner-1.mp3
+audio/attack-corner-2.mp3
+audio/attack-corner-3.mp3
+audio/attack-corner-4.mp3
+audio/attack-corner-5.mp3
+# defend-corner — Defending a corner kick-in
+audio/defend-corner.mp3
+audio/defend-corner-1.mp3
+audio/defend-corner-2.mp3
+audio/defend-corner-3.mp3
+audio/defend-corner-4.mp3
+audio/defend-corner-5.mp3
+# attack-kick-own — Attacking kick-in in our half
+audio/attack-kick-own.mp3
+audio/attack-kick-own-1.mp3
+audio/attack-kick-own-2.mp3
+audio/attack-kick-own-3.mp3
+audio/attack-kick-own-4.mp3
+# attack-kick-opp — Attacking kick-in in their half
+audio/attack-kick-opp.mp3
+audio/attack-kick-opp-1.mp3
+audio/attack-kick-opp-2.mp3
+audio/attack-kick-opp-3.mp3
+audio/attack-kick-opp-4.mp3
+# defend-kick-own — Defending a kick-in in our half
+audio/defend-kick-own.mp3
+audio/defend-kick-own-1.mp3
+audio/defend-kick-own-2.mp3
+audio/defend-kick-own-3.mp3
+audio/defend-kick-own-4.mp3
+# defend-kick-opp — Defending a kick-in in their half
+audio/defend-kick-opp.mp3
+audio/defend-kick-opp-1.mp3
+audio/defend-kick-opp-2.mp3
+audio/defend-kick-opp-3.mp3
+audio/defend-kick-opp-4.mp3
+# goal-kick — Goal kick on the floor
+audio/goal-kick.mp3
+audio/goal-kick-1.mp3
+audio/goal-kick-2.mp3
+audio/goal-kick-3.mp3
+audio/goal-kick-4.mp3
+audio/goal-kick-5.mp3
+# goal-kick-press — When they sprint at the goal kick
+audio/goal-kick-press.mp3
+audio/goal-kick-press-1.mp3
+audio/goal-kick-press-2.mp3
+audio/goal-kick-press-3.mp3
+audio/goal-kick-press-4.mp3
+# keeper-roll — Quick roll to the wide defender
+audio/keeper-roll.mp3
+audio/keeper-roll-1.mp3
+audio/keeper-roll-2.mp3
+audio/keeper-roll-3.mp3
+audio/keeper-roll-4.mp3
+# keeper-to-cm — Set and play to the Shield
+audio/keeper-to-cm.mp3
+audio/keeper-to-cm-1.mp3
+audio/keeper-to-cm-2.mp3
+audio/keeper-to-cm-3.mp3
+audio/keeper-to-cm-4.mp3

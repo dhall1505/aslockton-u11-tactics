@@ -1,0 +1,273 @@
+Aslockton & Orston FC U11 — narration scripts
+Source of truth: content/narration.json
+Record one MP3 per step, British English coach voice, kid-friendly.
+Per-step files are preferred. A single audio/<id>.mp3 is the optional full-file fallback.
+Do not record audio/_range-probe.mp3 — that silent file only checks offline playback.
+
+# gk — Goalkeeper
+# audio/gk-1.mp3
+You are the goalkeeper. Stay near your goal, and use your voice. You can see the whole pitch.
+
+# audio/gk-2.mp3
+In our third, pass it on the floor to a wide defender. No big kick down the middle.
+
+# audio/gk-3.mp3
+If a player is stuck, they pass back to your feet. You play the free side, or forward. Never across our goal.
+
+# audio/gk-4.mp3
+If we lose it, get set on your line. Eyes on the ball. Tell your defenders who to pick up.
+
+# audio/gk-5.mp3
+After a save, roll it quickly to a free player on the quiet side. Then we play forward.
+
+
+# ld — Left defender
+# audio/ld-1.mp3
+You are the left defender. The left side is yours. Stay close to the centre defender.
+
+# audio/ld-2.mp3
+When we have the ball, step wide so there is a way out. Don't stray away from the team.
+
+# audio/ld-3.mp3
+If you get it, play forward. Find the Shield, the Link, or the striker. Then go with the pass.
+
+# audio/ld-4.mp3
+The moment we lose it, sprint back to your spot in the back three. We get compact together.
+
+# audio/ld-5.mp3
+If you are in our box and you are unsure, pass back to the keeper. Never across the front of our goal.
+
+
+# cd — Centre defender
+# audio/cd-1.mp3
+You are the centre defender. Stay in the middle. You are the spare player behind the ball.
+
+# audio/cd-2.mp3
+The wide defenders step out. You stay central and move up with them. Keep the gap short.
+
+# audio/cd-3.mp3
+If the ball comes to you, play it forward to the Shield. Don't carry it across the back.
+
+# audio/cd-4.mp3
+In our third, if the forward pass is not on, go back to the keeper. Not across our goal.
+
+# audio/cd-5.mp3
+If their striker runs at you, stay goalside and stay on your feet. Block it. No heading.
+
+
+# rd — Right defender
+# audio/rd-1.mp3
+You are the right defender. The right side is yours. Stay close to the centre defender.
+
+# audio/rd-2.mp3
+When we have the ball, step wide so there is a way out. Don't stray away from the team.
+
+# audio/rd-3.mp3
+If you get it, play forward. Find the Shield, the Link, or the striker. Then go with the pass.
+
+# audio/rd-4.mp3
+The moment we lose it, sprint back to your spot in the back three. We get compact together.
+
+# audio/rd-5.mp3
+If you are in our box and you are unsure, pass back to the keeper. Never across the front of our goal.
+
+
+# sh — Shield
+# audio/sh-1.mp3
+You are the Shield, the deeper midfielder. Stay close to the Link, just in front of the defence.
+
+# audio/sh-2.mp3
+Show for the ball facing forward. You are the pass we play once we are out of our third.
+
+# audio/sh-3.mp3
+When it arrives, play forward quickly. To the Link, or into the space in front of the striker.
+
+# audio/sh-4.mp3
+If we lose it, drop in front of the centre defender. Close the gap. Protect the middle.
+
+# audio/sh-5.mp3
+If the forward pass is not on, give it back to a defender or the keeper. Then show again.
+
+
+# lk — Link
+# audio/lk-1.mp3
+You are the Link. Stay close to the Shield and close to the striker. You join them up.
+
+# audio/lk-2.mp3
+Come a few steps toward the ball, on an angle, so you can see the striker.
+
+# audio/lk-3.mp3
+Your pass is to the striker. Into his feet, or into the space in front of him. There is no offside.
+
+# audio/lk-4.mp3
+If you can't play him, give it to the Shield. The Shield is close. The next pass still goes forward.
+
+# audio/lk-5.mp3
+If we lose it, get back next to the Shield. Don't get left up the pitch on your own.
+
+
+# st — Striker
+# audio/st-1.mp3
+You are the striker. Stay the highest player, right on their last defender. We want to find you.
+
+# audio/st-2.mp3
+There is no offside. You can wait in front of their defender and run onto a pass in the space.
+
+# audio/st-3.mp3
+Or take two steps toward the ball, turn, and shoot. Your first touch sets it. Have a go.
+
+# audio/st-4.mp3
+If you can't turn, pass it back to the Link and spin. The Link will try to play it straight back in front of you.
+
+# audio/st-5.mp3
+Don't drop back to our keeper. Stay within a shout of the Link, so we can play forward to you.
+
+
+# attack-corner — Attacking corner kick-in
+# audio/attack-corner-1.mp3
+Corner kick-in. One safe pass, then forward. Centre defender and the far defender, you stay at home.
+
+# audio/attack-corner-2.mp3
+Right defender, play the short pass to the Link. No big boot into the box.
+
+# audio/attack-corner-3.mp3
+Link, now play the striker. Into his feet, or into the space in front of him. Then we attack the goal.
+
+# audio/attack-corner-4.mp3
+If the striker is covered, play the Shield. The Shield plays the striker next. One safe pass, then forward.
+
+# audio/attack-corner-5.mp3
+The two at home do not come up. If we lose it, they are already there. Everyone else, back to your shape.
+
+
+# defend-corner — Defending a corner kick-in
+# audio/defend-corner-1.mp3
+They have a corner kick-in. Stay calm and stay compact. Everyone has one job.
+
+# audio/defend-corner-2.mp3
+Right defender, you block the short pass. Get in the lane. Don't dive in.
+
+# audio/defend-corner-3.mp3
+Keeper, near post. Centre defender, in front of goal. Left defender, tuck in on the far side.
+
+# audio/defend-corner-4.mp3
+Shield, stop the pass back out. Link, stay close to the Shield. We don't all stand on the goal line.
+
+# audio/defend-corner-5.mp3
+Striker, stay up within a shout of the Link. If we win it, we play forward to you, then we get our shape.
+
+
+# attack-kick-own — Attacking kick-in in our half
+# audio/attack-kick-own-1.mp3
+Kick-in in our half. Get it safe first. Never pass across the front of our goal.
+
+# audio/attack-kick-own-2.mp3
+Left defender, pass forward to the centre defender on an angle, or up to the Shield. Not square.
+
+# audio/attack-kick-own-3.mp3
+Whoever receives it plays forward next. Find a midfielder facing the striker. Then we are out.
+
+# audio/attack-kick-own-4.mp3
+If that pass is not on, go back to the keeper and let them switch it. Right defender, you stay home.
+
+
+# attack-kick-opp — Attacking kick-in in their half
+# audio/attack-kick-opp-1.mp3
+Kick-in in their half. One safe pass, then find the striker. Centre defender, you stay back.
+
+# audio/attack-kick-opp-2.mp3
+Right defender, play short to the Link. Link, you should be facing the striker.
+
+# audio/attack-kick-opp-3.mp3
+Play the striker, or the Shield if the striker is covered. The next pass goes forward.
+
+# audio/attack-kick-opp-4.mp3
+One defender stays with the centre defender. If we lose it, they slow the counter. Everyone else gets compact.
+
+
+# defend-kick-own — Defending a kick-in in our half
+# audio/defend-kick-own-1.mp3
+They have a kick-in in our half. Nearest player, block the short pass. Show them away from goal.
+
+# audio/defend-kick-own-2.mp3
+Everyone else, hold your spots. We do not all run to the touchline. Stay compact.
+
+# audio/defend-kick-own-3.mp3
+Centre defender, the middle is yours. Keeper, you organise. No diving in, and no heading.
+
+# audio/defend-kick-own-4.mp3
+When we win it, play forward if it's on. If not, find the keeper. Safe first, then forward.
+
+
+# defend-kick-opp — Defending a kick-in in their half
+# audio/defend-kick-opp-1.mp3
+Kick-in in their half. Don't all run to the ball. Hold the shape and keep the gaps short.
+
+# audio/defend-kick-opp-2.mp3
+Nearest player, block the short pass. Everyone else shuffles across together.
+
+# audio/defend-kick-opp-3.mp3
+Striker, stay high enough for a forward pass, and close enough to the Link that you are not alone.
+
+# audio/defend-kick-opp-4.mp3
+If they keep it, we stay small and behind the ball. If we win it, we play forward early.
+
+
+# goal-kick — Goal kick on the floor
+# audio/goal-kick-1.mp3
+Goal kick. Wait. The other team must stand in their own half until you pass it. We have a moment.
+
+# audio/goal-kick-2.mp3
+First player: a wide defender, out by the edge of the box. Second: the centre defender, to the side and slightly behind.
+
+# audio/goal-kick-3.mp3
+Shield and Link, show in front and face forward. Striker, stay high and pin their defenders.
+
+# audio/goal-kick-4.mp3
+Pass it on the floor to the wide player. They will sprint at us now. Wide player, next pass is forward to the Shield.
+
+# audio/goal-kick-5.mp3
+Shield, play forward straight away. Into the Link, or into the space for the striker. Then we attack.
+
+
+# goal-kick-press — When they sprint at the goal kick
+# audio/goal-kick-press-1.mp3
+Sometimes they sprint at the first player as soon as the ball is kicked. Don't panic.
+
+# audio/goal-kick-press-2.mp3
+If the wide defender is closed down, pass back to the keeper. Do not pass across our goal.
+
+# audio/goal-kick-press-3.mp3
+Keeper, switch it to the wide defender on the free side. You play it. They don't pass it across the goal.
+
+# audio/goal-kick-press-4.mp3
+Or the Shield drops in, receives it facing forward, and plays the forward pass. If in doubt, back to the keeper or wide.
+
+
+# keeper-roll — Quick roll to the wide defender
+# audio/keeper-roll-1.mp3
+You have made the save. Before you put the ball down, look. Which side has no opponent?
+
+# audio/keeper-roll-2.mp3
+Roll it quickly to the wide defender on the free side. Along the floor, to their feet. No punt.
+
+# audio/keeper-roll-3.mp3
+Wide defender, don't wait. Play forward to the Shield, or into the striker. We are out of our third.
+
+# audio/keeper-roll-4.mp3
+If both wide players are marked, roll it to the centre defender or the Shield, whoever is free and facing forward.
+
+
+# keeper-to-cm — Set and play to the Shield
+# audio/keeper-to-cm-1.mp3
+If you have a second, hold it and look. Shield, drop a little and show, facing up the pitch.
+
+# audio/keeper-to-cm-2.mp3
+Throw or roll it to the Shield's feet. Not a punt down the middle. To their feet.
+
+# audio/keeper-to-cm-3.mp3
+Shield, first thought is forward. Link or striker, into space. There is no offside, so play it early.
+
+# audio/keeper-to-cm-4.mp3
+If the Shield is under pressure, give it straight back to the keeper. We try the other side. Safe, then forward.
+

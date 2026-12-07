@@ -1,0 +1,353 @@
+{
+  "club": "Aslockton & Orston FC",
+  "nickname": "The Cranmers",
+  "established": 2000,
+  "team": "U11",
+  "league": "Nottinghamshire Youth Football League",
+  "motto": "Safe in our third. Then play forward. Stay close.",
+  "roles": [
+    {
+      "id": "gk",
+      "title": "Goalkeeper",
+      "short": "GK",
+      "file": "goalkeeper.html",
+      "job": "Last player. Safe passes only. Then we go forward.",
+      "responsibilities": [
+        "Stay near your goal. You are the last player.",
+        "On goal kicks, pass on the floor to a wide defender. No big kicks.",
+        "After a save, roll it quickly to a free player on the quiet side.",
+        "If a pass comes back, play the free side or play forward. Never across our goal.",
+        "Use your voice. You can see everyone."
+      ],
+      "dos": [
+        "Point to the player you are passing to.",
+        "Wait for the other team to retreat on a goal kick.",
+        "Roll the ball to feet."
+      ],
+      "donts": [
+        "Punt it down the middle.",
+        "Pass across your own goal.",
+        "Wander up the pitch.",
+        "Kick it straight to their striker."
+      ]
+    },
+    {
+      "id": "ld",
+      "title": "Left defender",
+      "short": "LD",
+      "file": "left-defender.html",
+      "job": "Left side. Get wide, play forward, sprint back.",
+      "responsibilities": [
+        "With the ball, step wide and give a simple way out.",
+        "Your next pass is forward, to the Shield, the Link, or the striker.",
+        "In our box, if you are unsure, pass back to the keeper.",
+        "Never pass across the front of our goal.",
+        "Lose the ball and you sprint straight back into the back three."
+      ],
+      "dos": [
+        "Stay close to the centre defender.",
+        "Play forward if you are facing that way.",
+        "Get goalside when you defend."
+      ],
+      "donts": [
+        "Pass square across our goal.",
+        "Watch after we lose it.",
+        "Dribble into the corner and get stuck."
+      ]
+    },
+    {
+      "id": "cd",
+      "title": "Centre defender",
+      "short": "CD",
+      "file": "centre-defender.html",
+      "job": "The spare player in the middle. Cover, then play forward.",
+      "responsibilities": [
+        "Stay in the middle. You are the safety player.",
+        "Let the wide defenders step out. You cover behind them.",
+        "If you get the ball, play forward to the Shield.",
+        "In our third, go back to the keeper if the forward pass is not on.",
+        "Talk. Tell the others to drop in, and call the middle."
+      ],
+      "dos": [
+        "Stay on your feet.",
+        "See the ball and see their striker.",
+        "Be the calm one."
+      ],
+      "donts": [
+        "Wander out wide.",
+        "All three of you go to the same player.",
+        "Head the ball. It is not allowed."
+      ]
+    },
+    {
+      "id": "rd",
+      "title": "Right defender",
+      "short": "RD",
+      "file": "right-defender.html",
+      "job": "Right side. Get wide, play forward, sprint back.",
+      "responsibilities": [
+        "With the ball, step wide and give a simple way out.",
+        "Your next pass is forward, to the Shield, the Link, or the striker.",
+        "In our box, if you are unsure, pass back to the keeper.",
+        "Never pass across the front of our goal.",
+        "Lose the ball and you sprint straight back into the back three."
+      ],
+      "dos": [
+        "Stay close to the centre defender.",
+        "Play forward if you are facing that way.",
+        "Get goalside when you defend."
+      ],
+      "donts": [
+        "Pass square across our goal.",
+        "Watch after we lose it.",
+        "Dribble into the corner and get stuck."
+      ]
+    },
+    {
+      "id": "sh",
+      "title": "Shield",
+      "short": "SH",
+      "nameNote": "Holding midfielder. The deeper one of the pair.",
+      "file": "shield.html",
+      "job": "Show facing forward. Play the next pass early.",
+      "responsibilities": [
+        "Stay close to the Link. You are a pair.",
+        "Show for the ball facing forward.",
+        "First pass is forward, to the Link or in front of the striker.",
+        "If you can't play forward, give it back and show again.",
+        "When we lose it, sit in front of the centre defender and protect the middle."
+      ],
+      "dos": [
+        "Check over your shoulder before you get the ball.",
+        "Play one touch or two, then forward.",
+        "Talk to the Link so you don't both go for the same ball."
+      ],
+      "donts": [
+        "Chase out to the wing and leave the middle empty.",
+        "Hide behind a defender.",
+        "Take lots of touches in our third."
+      ]
+    },
+    {
+      "id": "lk",
+      "title": "Link",
+      "short": "LK",
+      "nameNote": "Attacking midfielder. A little closer to the striker.",
+      "file": "link.html",
+      "job": "Your pass is to the striker. Stay close to the Shield.",
+      "responsibilities": [
+        "Stay between the Shield and the striker. Close to both.",
+        "The pass you want is to the striker, into his feet or into the space in front.",
+        "There is no offside. He can be waiting in front of their defender.",
+        "If you can't play him, give it to the Shield. The next pass still goes forward.",
+        "Lose it, and get back beside the Shield. Don't get left up the pitch."
+      ],
+      "dos": [
+        "Show on an angle so you can see the striker.",
+        "Play early. Don't wait for the perfect pass.",
+        "Go with the pass after you play it."
+      ],
+      "donts": [
+        "Stand on top of the striker.",
+        "Wander out wide and leave him alone.",
+        "Turn back and pass square across our team."
+      ]
+    },
+    {
+      "id": "st",
+      "title": "Striker",
+      "short": "ST",
+      "file": "striker.html",
+      "job": "Stay highest. Attack the space. Score.",
+      "responsibilities": [
+        "Stay the highest player. Live on their last defender.",
+        "You can stand in front of him. There is no offside. Attack the space.",
+        "Or check two steps toward the ball, turn, and shoot.",
+        "If you can't turn, give it to the Link and spin for the next one.",
+        "Don't drop to our keeper, and don't get so far away that nobody can pass to you."
+      ],
+      "dos": [
+        "Call for the ball early.",
+        "Shoot low if you get the chance.",
+        "Spin and go again if the first pass is not right."
+      ],
+      "donts": [
+        "Come all the way back to our goalkeeper.",
+        "Stand still with your back to goal.",
+        "Dribble into the corner and get stuck."
+      ]
+    }
+  ],
+  "setPieces": [
+    {
+      "id": "attack-corner",
+      "title": "Attacking corner kick-in",
+      "file": "corner-attack.html",
+      "summary": "One short pass, then forward to the striker. Two players stay home.",
+      "points": [
+        "Right defender plays a short pass to the Link. No big boot into the box.",
+        "The Link's next pass is to the striker, into his feet or into the space in front.",
+        "If the striker is covered, play the Shield, who plays the forward pass.",
+        "Centre defender and the far defender stay at home so we are not caught on the counter.",
+        "If the kick-in is on the left, swap the left and right defenders."
+      ]
+    },
+    {
+      "id": "defend-corner",
+      "title": "Defending a corner kick-in",
+      "file": "corner-defend.html",
+      "summary": "Block the short pass, guard the goal, keep one player up.",
+      "points": [
+        "The nearest defender blocks the short pass. Get in the lane. Don't dive in.",
+        "Keeper takes the near post. Centre defender stands in front of goal.",
+        "The far defender tucks in. The Shield stops the pass that comes back out.",
+        "Striker stays up, close enough to the Link for a forward pass if we win it.",
+        "Win it, play forward or clear it simply, then sprint back to 3-2-1."
+      ]
+    },
+    {
+      "id": "attack-kick-own",
+      "title": "Attacking kick-in in our half",
+      "file": "kick-in-own-attack.html",
+      "summary": "Safe first. Never across our goal. Then one pass forward.",
+      "points": [
+        "Never pass across the front of our goal.",
+        "First pass is forward on an angle, to the centre defender or up to the Shield.",
+        "The next pass goes forward, out of our third, toward the striker.",
+        "If that pass is not on, go back to the keeper and let them switch it.",
+        "The other wide defender stays in the back three."
+      ]
+    },
+    {
+      "id": "attack-kick-opp",
+      "title": "Attacking kick-in in their half",
+      "file": "kick-in-opp-attack.html",
+      "summary": "One safe pass, then the striker. Two stay back.",
+      "points": [
+        "One short pass to the Link, who is facing the striker.",
+        "Next pass is to the striker, or to the Shield if the striker is covered.",
+        "Centre defender and the far defender stay back.",
+        "If we lose it, those two slow the counter and everyone else gets compact."
+      ]
+    },
+    {
+      "id": "defend-kick-own",
+      "title": "Defending a kick-in in our half",
+      "file": "kick-in-own-defend.html",
+      "summary": "Block the short pass. Everyone else holds their shape.",
+      "points": [
+        "Nearest player blocks the easy short pass and shows them away from goal.",
+        "Everyone else holds their spot. Don't get pulled to the touchline.",
+        "Centre defender keeps the middle. The keeper talks.",
+        "Win it and play forward, or back to the keeper if that is safer."
+      ]
+    },
+    {
+      "id": "defend-kick-opp",
+      "title": "Defending a kick-in in their half",
+      "file": "kick-in-opp-defend.html",
+      "summary": "Stay compact. Don't all run to the ball.",
+      "points": [
+        "Don't all run to the ball. Shuffle across together.",
+        "Nearest player blocks the short pass. Everyone else holds the shape.",
+        "Striker stays high enough to be a forward pass, and close to the Link.",
+        "When we win it, play forward early. If they keep it, stay small and behind the ball."
+      ]
+    }
+  ],
+  "goalKicks": {
+    "title": "Goal kicks & keeper distribution",
+    "file": "goal-kicks.html",
+    "summary": "Safe in our third. One floor pass out of the box, then forward. No punts.",
+    "intro": "A long kick feels easy, but a poor kick gives them the ball at once. We get out of our box with one or two safe passes on the floor. Then we play forward.",
+    "items": [
+      {
+        "id": "goal-kick",
+        "title": "Goal kick on the floor",
+        "blurb": "They must retreat into their own half. First pass is a wide defender. Second is the centre defender. Then we play forward."
+      },
+      {
+        "id": "goal-kick-press",
+        "title": "When they sprint at the first pass",
+        "blurb": "The moment the ball is kicked, they can run. If our player is closed, the ball goes back to the keeper, or the Shield drops in. Never across our goal."
+      },
+      {
+        "id": "keeper-roll",
+        "title": "Quick roll to the wide defender",
+        "blurb": "After a save, look first. Roll it to the wide defender on the side away from their players. Then that player plays forward."
+      },
+      {
+        "id": "keeper-to-cm",
+        "title": "Set and play to the Shield",
+        "blurb": "If you have a second, the Shield shows facing forward. Throw or roll it to their feet. First thought is a forward pass."
+      }
+    ],
+    "dos": [
+      "Pass on the floor to a wide defender, or to the centre defender if the wide pass is closed.",
+      "Then one forward pass, out of our third and toward the striker.",
+      "If they sprint at the first player, pass back to the keeper or let the Shield drop in.",
+      "After a save, roll or throw to the free side, to feet.",
+      "On a goal kick, wait until they are in their own half, then play."
+    ],
+    "donts": [
+      "No long kicks and no punts down the middle.",
+      "No passes across the front of our goal.",
+      "Don't take extra passes in our box.",
+      "Don't roll it at a player who is marked.",
+      "If in doubt, play wide or back to the keeper."
+    ]
+  },
+  "rules": [
+    {
+      "n": 1,
+      "title": "Stay in your area",
+      "text": "The pitch has a job for you. Do that job. If everyone chases the ball, we have no shape."
+    },
+    {
+      "n": 2,
+      "title": "Stay close together",
+      "text": "Short gaps between the lines. We step up together when we have the ball, and we drop back together when we lose it. With the ball we get wider. Without it we get narrower and behind the ball. Nobody gets left on their own."
+    },
+    {
+      "n": 3,
+      "title": "Safe, then forward",
+      "text": "In our third, one or two short passes to get out of the box. Then play forward to the striker. No big kicks down the middle."
+    },
+    {
+      "n": 4,
+      "title": "Keep two or three behind the ball",
+      "text": "The centre defender is almost always one of them. If we lose it, we are not all stood in their goal."
+    },
+    {
+      "n": 5,
+      "title": "Lose it, get back",
+      "text": "The first thing you do is sprint to your spot. Then we can win it. Fast feet, then shape."
+    }
+  ],
+  "format": [
+    "7v7. One goalkeeper and six outfield players.",
+    "Squad of 11. The goalkeeper stays in goal. Four subs rotate. If you come on, take that player's job.",
+    "No offside. The striker can stay in front of their last defender.",
+    "No heading. Use your feet, or block it with your body.",
+    "If the ball goes out, it is a kick-in. That includes corners: if they put it out over our goal line, we kick in from the corner.",
+    "Goal kicks: the other team must retreat into their own half, and they cannot come into our half until the ball is played."
+  ],
+  "sheetLines": {
+    "positions": [
+      ["GK", "Floor pass to a wide defender. No big kicks. Then stay."],
+      ["LD / RD", "Step wide, play forward, sprint back into the three."],
+      ["CD", "Stay central. Cover. Play forward or back to the keeper."],
+      ["Shield", "Deeper midfielder. Face forward. Play the next pass early."],
+      ["Link", "Closer to the striker. The pass is to him."],
+      ["ST", "Stay highest. Attack the space. There is no offside."]
+    ],
+    "restarts": [
+      ["Corner kick-in", "Short pass, then to the striker. Centre defender and the far defender stay."],
+      ["Kick-in, our half", "No ball across our goal. Then a forward pass."],
+      ["Kick-in, their half", "One safe pass, then the striker. Two stay home."],
+      ["Defend a kick-in", "Block the short pass. Stay compact. Don't chase out of shape."],
+      ["Goal kick", "They retreat. Floor pass to a wide defender, then forward."],
+      ["From the keeper's hands", "Roll to the free side. No punts."]
+    ]
+  }
+}
