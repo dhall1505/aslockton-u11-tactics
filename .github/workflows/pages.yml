@@ -29,6 +29,10 @@ jobs:
           node-version: 22
       - name: Build site and precache
         run: node build.mjs
+      - name: Confirm apex custom domain
+        run: |
+          test "$(tr -d '[:space:]' < _site/CNAME)" = "aofc-tactics.co.uk"
+          echo "Artifact CNAME is the apex. GitHub Pages redirects www.aofc-tactics.co.uk to it once www DNS points at dhall1505.github.io."
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Upload site

@@ -41,16 +41,27 @@ The service worker is built by `node build.mjs`. It precaches every page, script
 
 ## Go live
 
-The site is published with GitHub Actions from `main` (see `.github/workflows/pages.yml`).
+The site is published with GitHub Actions from `main` (`.github/workflows/pages.yml`). The build writes `CNAME` into the published folder (`_site/CNAME`) containing only:
 
-In the repo: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+```
+aofc-tactics.co.uk
+```
 
-The custom domain is `aofc-tactics.co.uk` (`CNAME`). At the domain registrar, point the apex at GitHub Pages:
+That is the apex. GitHub Pages then redirects `www.aofc-tactics.co.uk` to `https://aofc-tactics.co.uk/` once the www DNS record points at `dhall1505.github.io`. Do not put `www` in the CNAME file.
 
-- `A` `@` `185.199.108.153`
-- `A` `@` `185.199.109.153`
-- `A` `@` `185.199.110.153`
-- `A` `@` `185.199.111.153`
-- `CNAME` `www` `dhall1505.github.io`
+Pages, scripts, styles, images, and the service worker use paths relative to the site root (`css/styles.css`, `js/app.js`, `./sw.js`). They resolve on `https://aofc-tactics.co.uk/` and are not prefixed with `/aslockton-u11-tactics/`.
 
-Until those records exist, the github.io address may redirect to the custom domain and not load. After DNS is in place, GitHub will issue HTTPS. The app scope is the domain root (`https://aofc-tactics.co.uk/`), which is what the iPad home-screen icon needs.
+Repo settings the owner still has to switch (this token cannot change Pages settings):
+
+1. Merge the pull request.
+2. **Settings → Pages → Build and deployment → Source: GitHub Actions.**
+3. After the first deploy, confirm **Custom domain** is `aofc-tactics.co.uk`. The CNAME file sets this. If the box is empty, enter `aofc-tactics.co.uk` and save. Leave www out of that box.
+4. DNS at the registrar (one.com), separate from this repo:
+   - `A` `@` `185.199.108.153`
+   - `A` `@` `185.199.109.153`
+   - `A` `@` `185.199.110.153`
+   - `A` `@` `185.199.111.153`
+   - `CNAME` `www` `dhall1505.github.io`
+5. After DNS has propagated and GitHub shows a certificate, tick **Enforce HTTPS** on that same Pages screen. The checkbox stays disabled until the certificate exists.
+
+Until those DNS records exist, `https://dhall1505.github.io/aslockton-u11-tactics/` redirects at the custom domain and will not load.

@@ -125,6 +125,16 @@ async function walk(dir, base = dir) {
   return out;
 }
 
+const APEX_DOMAIN = "aofc-tactics.co.uk";
+
+async function publishCname() {
+  const body = APEX_DOMAIN + "\n";
+  await writeFile(path.join(root, "CNAME"), body);
+  await writeFile(path.join(site, "CNAME"), body);
+  const published = (await readFile(path.join(site, "CNAME"), "utf8")).trim();
+  if (published !== APEX_DOMAIN) throw new Error("Published CNAME is " + published);
+}
+
 async function copySite() {
   await rm(site, { recursive: true, force: true });
   await mkdir(site, { recursive: true });
@@ -276,6 +286,17 @@ async function main() {
   await writeFile(path.join(root, "audio/SCRIPTS.txt"), written.scripts);
   await writeFile(path.join(root, "audio/EXPECTED.txt"), written.expected);
   await copySite();
+  await publishCname();
+  const publishedFiles = await walk(site);
+  const rooted = publishedFiles.filter((rel) => /aslockton-u11-tactics/.test(rel));
+  if (rooted.length) throw new Error("Unexpected project-path files: " + rooted.join(", "));
+  for (const rel of publishedFiles) {
+    if (!/\.(html|js|css|webmanifest|json)$/.test(rel)) continue;
+    const text = await readFile(path.join(site, rel), "utf8");
+    if (text.includes("/aslockton-u11-tactics/")) {
+      throw new Error(rel + " still points at /aslockton-u11-tactics/");
+    }
+  }
   const files = (await walk(site)).filter((rel) => rel !== "sw.js" && rel !== "precache-manifest.json").sort();
   const urls = ["./"];
   for (const rel of files) urls.push("./" + rel);
