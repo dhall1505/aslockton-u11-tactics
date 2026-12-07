@@ -1,0 +1,574 @@
+{
+  "animations": [
+    {
+      "id": "gk",
+      "title": "Goalkeeper",
+      "steps": [
+        {
+          "n": 1,
+          "keyframe": "set",
+          "phase": "shape",
+          "say": "You are the goalkeeper. Stay near your goal, and use your voice. You can see the whole pitch."
+        },
+        {
+          "n": 2,
+          "keyframe": "safe",
+          "phase": "safe",
+          "say": "In our third, pass it on the floor to a wide defender. No big kick down the middle."
+        },
+        {
+          "n": 3,
+          "keyframe": "backpass",
+          "phase": "with",
+          "say": "If a player is stuck, they pass back to your feet. You play the free side, or forward. Never across our goal."
+        },
+        {
+          "n": 4,
+          "keyframe": "lost",
+          "phase": "lose",
+          "say": "If we lose it, get set on your line. Eyes on the ball. Tell your defenders who to pick up."
+        },
+        {
+          "n": 5,
+          "keyframe": "roll",
+          "phase": "win",
+          "say": "After a save, roll it quickly to a free player on the quiet side. Then we play forward."
+        }
+      ]
+    },
+    {
+      "id": "ld",
+      "title": "Left defender",
+      "steps": [
+        {
+          "n": 1,
+          "keyframe": "area",
+          "phase": "shape",
+          "say": "You are the left defender. The left side is yours. Stay close to the centre defender."
+        },
+        {
+          "n": 2,
+          "keyframe": "wide",
+          "phase": "with",
+          "say": "When we have the ball, step wide so there is a way out. Don't stray away from the team."
+        },
+        {
+          "n": 3,
+          "keyframe": "forward",
+          "phase": "forward",
+          "say": "If you get it, play forward. Find the Shield, the Link, or the striker. Then go with the pass."
+        },
+        {
+          "n": 4,
+          "keyframe": "recover",
+          "phase": "lose",
+          "say": "The moment we lose it, sprint back to your spot in the back three. We get compact together."
+        },
+        {
+          "n": 5,
+          "keyframe": "doubt",
+          "phase": "safe",
+          "say": "If you are in our box and you are unsure, pass back to the keeper. Never across the front of our goal."
+        }
+      ]
+    },
+    {
+      "id": "cd",
+      "title": "Centre defender",
+      "steps": [
+        {
+          "n": 1,
+          "keyframe": "spare",
+          "phase": "shape",
+          "say": "You are the centre defender. Stay in the middle. You are the spare player behind the ball."
+        },
+        {
+          "n": 2,
+          "keyframe": "cover",
+          "phase": "with",
+          "say": "The wide defenders step out. You stay central and move up with them. Keep the gap short."
+        },
+        {
+          "n": 3,
+          "keyframe": "forward",
+          "phase": "forward",
+          "say": "If the ball comes to you, play it forward to the Shield. Don't carry it across the back."
+        },
+        {
+          "n": 4,
+          "keyframe": "doubt",
+          "phase": "safe",
+          "say": "In our third, if the forward pass is not on, go back to the keeper. Not across our goal."
+        },
+        {
+          "n": 5,
+          "keyframe": "duel",
+          "phase": "without",
+          "say": "If their striker runs at you, stay goalside and stay on your feet. Block it. No heading."
+        }
+      ]
+    },
+    {
+      "id": "rd",
+      "title": "Right defender",
+      "steps": [
+        {
+          "n": 1,
+          "keyframe": "area",
+          "phase": "shape",
+          "say": "You are the right defender. The right side is yours. Stay close to the centre defender."
+        },
+        {
+          "n": 2,
+          "keyframe": "wide",
+          "phase": "with",
+          "say": "When we have the ball, step wide so there is a way out. Don't stray away from the team."
+        },
+        {
+          "n": 3,
+          "keyframe": "forward",
+          "phase": "forward",
+          "say": "If you get it, play forward. Find the Shield, the Link, or the striker. Then go with the pass."
+        },
+        {
+          "n": 4,
+          "keyframe": "recover",
+          "phase": "lose",
+          "say": "The moment we lose it, sprint back to your spot in the back three. We get compact together."
+        },
+        {
+          "n": 5,
+          "keyframe": "doubt",
+          "phase": "safe",
+          "say": "If you are in our box and you are unsure, pass back to the keeper. Never across the front of our goal."
+        }
+      ]
+    },
+    {
+      "id": "sh",
+      "title": "Shield",
+      "steps": [
+        {
+          "n": 1,
+          "keyframe": "pair",
+          "phase": "shape",
+          "say": "You are the Shield, the deeper midfielder. Stay close to the Link, just in front of the defence."
+        },
+        {
+          "n": 2,
+          "keyframe": "show",
+          "phase": "with",
+          "say": "Show for the ball facing forward. You are the pass we play once we are out of our third."
+        },
+        {
+          "n": 3,
+          "keyframe": "forward",
+          "phase": "forward",
+          "say": "When it arrives, play forward quickly. To the Link, or into the space in front of the striker."
+        },
+        {
+          "n": 4,
+          "keyframe": "screen",
+          "phase": "without",
+          "say": "If we lose it, drop in front of the centre defender. Close the gap. Protect the middle."
+        },
+        {
+          "n": 5,
+          "keyframe": "doubt",
+          "phase": "safe",
+          "say": "If the forward pass is not on, give it back to a defender or the keeper. Then show again."
+        }
+      ]
+    },
+    {
+      "id": "lk",
+      "title": "Link",
+      "steps": [
+        {
+          "n": 1,
+          "keyframe": "pocket",
+          "phase": "shape",
+          "say": "You are the Link. Stay close to the Shield and close to the striker. You join them up."
+        },
+        {
+          "n": 2,
+          "keyframe": "show",
+          "phase": "with",
+          "say": "Come a few steps toward the ball, on an angle, so you can see the striker."
+        },
+        {
+          "n": 3,
+          "keyframe": "forward",
+          "phase": "forward",
+          "say": "Your pass is to the striker. Into his feet, or into the space in front of him. There is no offside."
+        },
+        {
+          "n": 4,
+          "keyframe": "doubt",
+          "phase": "safe",
+          "say": "If you can't play him, give it to the Shield. The Shield is close. The next pass still goes forward."
+        },
+        {
+          "n": 5,
+          "keyframe": "compact",
+          "phase": "lose",
+          "say": "If we lose it, get back next to the Shield. Don't get left up the pitch on your own."
+        }
+      ]
+    },
+    {
+      "id": "st",
+      "title": "Striker",
+      "steps": [
+        {
+          "n": 1,
+          "keyframe": "high",
+          "phase": "shape",
+          "say": "You are the striker. Stay the highest player, right on their last defender. We want to find you."
+        },
+        {
+          "n": 2,
+          "keyframe": "space",
+          "phase": "forward",
+          "say": "There is no offside. You can wait in front of their defender and run onto a pass in the space."
+        },
+        {
+          "n": 3,
+          "keyframe": "check",
+          "phase": "with",
+          "say": "Or take two steps toward the ball, turn, and shoot. Your first touch sets it. Have a go."
+        },
+        {
+          "n": 4,
+          "keyframe": "lay",
+          "phase": "with",
+          "say": "If you can't turn, pass it back to the Link and spin. The Link will try to play it straight back in front of you."
+        },
+        {
+          "n": 5,
+          "keyframe": "compact",
+          "phase": "lose",
+          "say": "Don't drop back to our keeper. Stay within a shout of the Link, so we can play forward to you."
+        }
+      ]
+    },
+    {
+      "id": "attack-corner",
+      "title": "Attacking corner kick-in",
+      "steps": [
+        {
+          "n": 1,
+          "keyframe": "setup",
+          "phase": "restart",
+          "say": "Corner kick-in. One safe pass, then forward. Centre defender and the far defender, you stay at home."
+        },
+        {
+          "n": 2,
+          "keyframe": "short",
+          "phase": "with",
+          "say": "Right defender, play the short pass to the Link. No big boot into the box."
+        },
+        {
+          "n": 3,
+          "keyframe": "forward",
+          "phase": "forward",
+          "say": "Link, now play the striker. Into his feet, or into the space in front of him. Then we attack the goal."
+        },
+        {
+          "n": 4,
+          "keyframe": "doubt",
+          "phase": "safe",
+          "say": "If the striker is covered, play the Shield. The Shield plays the striker next. One safe pass, then forward."
+        },
+        {
+          "n": 5,
+          "keyframe": "rest",
+          "phase": "lose",
+          "say": "The two at home do not come up. If we lose it, they are already there. Everyone else, back to your shape."
+        }
+      ]
+    },
+    {
+      "id": "defend-corner",
+      "title": "Defending a corner kick-in",
+      "steps": [
+        {
+          "n": 1,
+          "keyframe": "jobs",
+          "phase": "restart",
+          "say": "They have a corner kick-in. Stay calm and stay compact. Everyone has one job."
+        },
+        {
+          "n": 2,
+          "keyframe": "block",
+          "phase": "without",
+          "say": "Right defender, you block the short pass. Get in the lane. Don't dive in."
+        },
+        {
+          "n": 3,
+          "keyframe": "goal",
+          "phase": "without",
+          "say": "Keeper, near post. Centre defender, in front of goal. Left defender, tuck in on the far side."
+        },
+        {
+          "n": 4,
+          "keyframe": "screen",
+          "phase": "without",
+          "say": "Shield, stop the pass back out. Link, stay close to the Shield. We don't all stand on the goal line."
+        },
+        {
+          "n": 5,
+          "keyframe": "counter",
+          "phase": "win",
+          "say": "Striker, stay up within a shout of the Link. If we win it, we play forward to you, then we get our shape."
+        }
+      ]
+    },
+    {
+      "id": "attack-kick-own",
+      "title": "Attacking kick-in in our half",
+      "steps": [
+        {
+          "n": 1,
+          "keyframe": "safe",
+          "phase": "safe",
+          "say": "Kick-in in our half. Get it safe first. Never pass across the front of our goal."
+        },
+        {
+          "n": 2,
+          "keyframe": "first",
+          "phase": "with",
+          "say": "Left defender, pass forward to the centre defender on an angle, or up to the Shield. Not square."
+        },
+        {
+          "n": 3,
+          "keyframe": "forward",
+          "phase": "forward",
+          "say": "Whoever receives it plays forward next. Find a midfielder facing the striker. Then we are out."
+        },
+        {
+          "n": 4,
+          "keyframe": "doubt",
+          "phase": "safe",
+          "say": "If that pass is not on, go back to the keeper and let them switch it. Right defender, you stay home."
+        }
+      ]
+    },
+    {
+      "id": "attack-kick-opp",
+      "title": "Attacking kick-in in their half",
+      "steps": [
+        {
+          "n": 1,
+          "keyframe": "idea",
+          "phase": "restart",
+          "say": "Kick-in in their half. One safe pass, then find the striker. Centre defender, you stay back."
+        },
+        {
+          "n": 2,
+          "keyframe": "short",
+          "phase": "with",
+          "say": "Right defender, play short to the Link. Link, you should be facing the striker."
+        },
+        {
+          "n": 3,
+          "keyframe": "forward",
+          "phase": "forward",
+          "say": "Play the striker, or the Shield if the striker is covered. The next pass goes forward."
+        },
+        {
+          "n": 4,
+          "keyframe": "rest",
+          "phase": "lose",
+          "say": "One defender stays with the centre defender. If we lose it, they slow the counter. Everyone else gets compact."
+        }
+      ]
+    },
+    {
+      "id": "defend-kick-own",
+      "title": "Defending a kick-in in our half",
+      "steps": [
+        {
+          "n": 1,
+          "keyframe": "block",
+          "phase": "without",
+          "say": "They have a kick-in in our half. Nearest player, block the short pass. Show them away from goal."
+        },
+        {
+          "n": 2,
+          "keyframe": "shape",
+          "phase": "without",
+          "say": "Everyone else, hold your spots. We do not all run to the touchline. Stay compact."
+        },
+        {
+          "n": 3,
+          "keyframe": "middle",
+          "phase": "without",
+          "say": "Centre defender, the middle is yours. Keeper, you organise. No diving in, and no heading."
+        },
+        {
+          "n": 4,
+          "keyframe": "win",
+          "phase": "win",
+          "say": "When we win it, play forward if it's on. If not, find the keeper. Safe first, then forward."
+        }
+      ]
+    },
+    {
+      "id": "defend-kick-opp",
+      "title": "Defending a kick-in in their half",
+      "steps": [
+        {
+          "n": 1,
+          "keyframe": "hold",
+          "phase": "without",
+          "say": "Kick-in in their half. Don't all run to the ball. Hold the shape and keep the gaps short."
+        },
+        {
+          "n": 2,
+          "keyframe": "nearest",
+          "phase": "without",
+          "say": "Nearest player, block the short pass. Everyone else shuffles across together."
+        },
+        {
+          "n": 3,
+          "keyframe": "striker",
+          "phase": "shape",
+          "say": "Striker, stay high enough for a forward pass, and close enough to the Link that you are not alone."
+        },
+        {
+          "n": 4,
+          "keyframe": "compact",
+          "phase": "without",
+          "say": "If they keep it, we stay small and behind the ball. If we win it, we play forward early."
+        }
+      ]
+    },
+    {
+      "id": "goal-kick",
+      "title": "Goal kick on the floor",
+      "steps": [
+        {
+          "n": 1,
+          "keyframe": "wait",
+          "phase": "restart",
+          "say": "Goal kick. Wait. The other team must stand in their own half until you pass it. We have a moment."
+        },
+        {
+          "n": 2,
+          "keyframe": "options",
+          "phase": "safe",
+          "say": "First player: a wide defender, out by the edge of the box. Second: the centre defender, to the side and slightly behind."
+        },
+        {
+          "n": 3,
+          "keyframe": "others",
+          "phase": "shape",
+          "say": "Shield and Link, show in front and face forward. Striker, stay high and pin their defenders."
+        },
+        {
+          "n": 4,
+          "keyframe": "play",
+          "phase": "with",
+          "say": "Pass it on the floor to the wide player. They will sprint at us now. Wide player, next pass is forward to the Shield."
+        },
+        {
+          "n": 5,
+          "keyframe": "forward",
+          "phase": "forward",
+          "say": "Shield, play forward straight away. Into the Link, or into the space for the striker. Then we attack."
+        }
+      ]
+    },
+    {
+      "id": "goal-kick-press",
+      "title": "When they sprint at the goal kick",
+      "steps": [
+        {
+          "n": 1,
+          "keyframe": "sprint",
+          "phase": "lose",
+          "say": "Sometimes they sprint at the first player as soon as the ball is kicked. Don't panic."
+        },
+        {
+          "n": 2,
+          "keyframe": "back",
+          "phase": "safe",
+          "say": "If the wide defender is closed down, pass back to the keeper. Do not pass across our goal."
+        },
+        {
+          "n": 3,
+          "keyframe": "switch",
+          "phase": "with",
+          "say": "Keeper, switch it to the wide defender on the free side. You play it. They don't pass it across the goal."
+        },
+        {
+          "n": 4,
+          "keyframe": "drop",
+          "phase": "forward",
+          "say": "Or the Shield drops in, receives it facing forward, and plays the forward pass. If in doubt, back to the keeper or wide."
+        }
+      ]
+    },
+    {
+      "id": "keeper-roll",
+      "title": "Quick roll to the wide defender",
+      "steps": [
+        {
+          "n": 1,
+          "keyframe": "save",
+          "phase": "win",
+          "say": "You have made the save. Before you put the ball down, look. Which side has no opponent?"
+        },
+        {
+          "n": 2,
+          "keyframe": "roll",
+          "phase": "safe",
+          "say": "Roll it quickly to the wide defender on the free side. Along the floor, to their feet. No punt."
+        },
+        {
+          "n": 3,
+          "keyframe": "forward",
+          "phase": "forward",
+          "say": "Wide defender, don't wait. Play forward to the Shield, or into the striker. We are out of our third."
+        },
+        {
+          "n": 4,
+          "keyframe": "doubt",
+          "phase": "safe",
+          "say": "If both wide players are marked, roll it to the centre defender or the Shield, whoever is free and facing forward."
+        }
+      ]
+    },
+    {
+      "id": "keeper-to-cm",
+      "title": "Set and play to the Shield",
+      "steps": [
+        {
+          "n": 1,
+          "keyframe": "set",
+          "phase": "safe",
+          "say": "If you have a second, hold it and look. Shield, drop a little and show, facing up the pitch."
+        },
+        {
+          "n": 2,
+          "keyframe": "throw",
+          "phase": "with",
+          "say": "Throw or roll it to the Shield's feet. Not a punt down the middle. To their feet."
+        },
+        {
+          "n": 3,
+          "keyframe": "forward",
+          "phase": "forward",
+          "say": "Shield, first thought is forward. Link or striker, into space. There is no offside, so play it early."
+        },
+        {
+          "n": 4,
+          "keyframe": "doubt",
+          "phase": "safe",
+          "say": "If the Shield is under pressure, give it straight back to the keeper. We try the other side. Safe, then forward."
+        }
+      ]
+    }
+  ]
+}
